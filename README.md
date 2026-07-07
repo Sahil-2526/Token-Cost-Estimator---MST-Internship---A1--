@@ -18,6 +18,6 @@ The project is built using **Python** and **Streamlit** to create a simple, inte
 
 ### Result
 
-<img width="1919" height="1076" alt="Project Result" src="https://github.com/user-attachments/assets/9f93e7fe-8765-47a6-bcd2-19774336f24b" />
+<img width="1919" height="1076" alt="Project Result" src="Result.png" />
 
 This project helped me understand the basics of building interactive web applications with Streamlit, handling user input, implementing conditional logic, and applying a simple real-world AI concept through token estimation.
