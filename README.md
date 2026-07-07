@@ -1,6 +1,6 @@
 # MirAI School of Technology – Assignment 1: Identity Echo Interface
 
-This is my first assignment for the **MirAI School of Technology Virtual Summer Internship 2026 (AI Builder Track)**.
+This is my first assignment for the **MirAI School of Technology Virtual Summer Internship 2026**.
 The project is built using **Python** and **Streamlit** to create a simple, interactive web application that collects a user's name and message, validates the input, and displays a personalized success response. It also includes a basic **AI token cost estimator**, which calculates the approximate number of tokens a message would consume based on its character count.
 
 ### Features
